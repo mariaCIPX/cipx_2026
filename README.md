@@ -13,7 +13,7 @@ This project demonstrates Python programming concepts including variables, lists
 
 ## 2. Game Components
 
-The game uses **36 Dot tiles**:
+The game uses **“Dot”** tiles only, with **36 tiles**:
 
 - Tile values range from `d1` through `d9`.
 - There are four copies of each tile value.
