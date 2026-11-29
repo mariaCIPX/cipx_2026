@@ -1,10 +1,31 @@
 python ../bin/mini_mahjong.py -debug -randomseed 1
-
-Computer play first? (y/n): y
+Computer play first? (y/n): n
 ====================================================
             *** TRADITIONAL MAHJONG ***             
 ====================================================
-          Computer:[]    [d3,d2,d5,d2,d4]           
+            Computer:[]    [d3,d2,d5,d2]            
+                         []                         
+
+                 Unopen Tiles: 27
+                  
+                         []                         
+            Human:[]    [d8,d8,d8,d7,d4]            
+Options: Discard/Rearrange/Win (D/R/W) d
+Which tile to discard ?d4
+====================================================
+            *** TRADITIONAL MAHJONG ***             
+====================================================
+            Computer:[]    [d3,d2,d5,d2]            
+                         []                         
+
+                 Unopen Tiles: 27
+                  
+                     []   [d4]                      
+             Human:[]    [d8,d8,d8,d7]              
+====================================================
+            *** TRADITIONAL MAHJONG ***             
+====================================================
+          Computer:[d3,d2,d5,d2,d4]    []           
                          []                         
 
                  Unopen Tiles: 27
@@ -13,255 +34,127 @@ Computer play first? (y/n): y
              Human:[]    [d8,d8,d8,d7]              
 Computer WIN!!!                                     
 Play Again (Y/N)? y
-Computer play first? (y/n): n
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[]    [d2,d8,d1,d7]            
-                         []                         
-
-                 Unopen Tiles: 27
-                  
-                         []                         
-            Human:[]    [d7,d1,d8,d5,d4]            
-Options: Discard/Rearrange/Win (D/R/W) d
-Which tile to discard ?d1
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[]    [d2,d8,d1,d7]            
-                         []                         
-
-                 Unopen Tiles: 27
-                  
-                     []   [d1]                      
-             Human:[]    [d7,d8,d5,d4]              
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[]    [d2,d8,d7,d2]            
-                     []   [d1]                      
-
-                 Unopen Tiles: 26
-                  
-                     []   [d1]                      
-             Human:[]    [d7,d8,d5,d4]              
-User Options - Claim/Draw (C/D): d
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[]    [d2,d8,d7,d2]            
-                     []   [d1]                      
-
-                 Unopen Tiles: 25
-                  
-                     []   [d1]                      
-            Human:[]    [d7,d8,d5,d4,d1]            
-Options: Discard/Rearrange/Win (D/R/W) d
-Which tile to discard ?d1
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[]    [d2,d8,d7,d2]            
-                     []   [d1]                      
-
-                 Unopen Tiles: 25
-                  
-                    [d1]   [d1]                     
-             Human:[]    [d7,d8,d5,d4]              
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[]    [d2,d8,d7,d2]            
-                    [d1]   [d1]                     
-
-                 Unopen Tiles: 24
-                  
-                    [d1]   [d1]                     
-             Human:[]    [d7,d8,d5,d4]              
-User Options - Claim/Draw (C/D): d
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[]    [d2,d8,d7,d2]            
-                    [d1]   [d1]                     
-
-                 Unopen Tiles: 23
-                  
-                    [d1]   [d1]                     
-            Human:[]    [d7,d8,d5,d4,d2]            
-Options: Discard/Rearrange/Win (D/R/W) d
-Which tile to discard ?d2
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[]    [d2,d8,d7,d2]            
-                    [d1]   [d1]                     
-
-                 Unopen Tiles: 23
-                  
-                   [d1,d1]   [d2]                   
-             Human:[]    [d7,d8,d5,d4]              
-
-            *** Computer Claims d2 ***
-             
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[d2,d2,d2]    [d8]             
-                   [d1,d1]   [d7]                   
-
-                 Unopen Tiles: 23
-                  
-                    [d1]   [d1]                     
-             Human:[]    [d7,d8,d5,d4]              
-User Options - Claim/Draw (C/D): d
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[d2,d2,d2]    [d8]             
-                   [d1,d1]   [d7]                   
-
-                 Unopen Tiles: 22
-                  
-                    [d1]   [d1]                     
-            Human:[]    [d7,d8,d5,d4,d5]            
-Options: Discard/Rearrange/Win (D/R/W) d 
-Which tile to discard ?d4
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[d2,d2,d2]    [d8]             
-                   [d1,d1]   [d7]                   
-
-                 Unopen Tiles: 22
-                  
-                   [d1,d1]   [d4]                   
-             Human:[]    [d7,d8,d5,d5]              
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-           Computer:[d2,d2,d2]    [d8,d8]           
-                   [d1,d1]   [d7]                   
-
-                 Unopen Tiles: 21
-                  
-                   [d1,d1]   [d4]                   
-             Human:[]    [d7,d8,d5,d5]              
-Computer WIN!!!                                     
-Play Again (Y/N)? y
 Computer play first? (y/n): y
 ====================================================
             *** TRADITIONAL MAHJONG ***             
 ====================================================
-            Computer:[]    [d1,d4,d8,d4]            
-                     []   [d9]                      
+            Computer:[]    [d2,d8,d7,d4]            
+                     []   [d1]                      
 
                  Unopen Tiles: 27
                   
                          []                         
-             Human:[]    [d8,d9,d4,d6]              
+             Human:[]    [d7,d1,d8,d5]              
 User Options - Claim/Draw (C/D): d
 ====================================================
             *** TRADITIONAL MAHJONG ***             
 ====================================================
-            Computer:[]    [d1,d4,d8,d4]            
-                     []   [d9]                      
+            Computer:[]    [d2,d8,d7,d4]            
+                     []   [d1]                      
 
                  Unopen Tiles: 26
                   
                          []                         
-            Human:[]    [d8,d9,d4,d6,d8]            
+            Human:[]    [d7,d1,d8,d5,d6]            
 Options: Discard/Rearrange/Win (D/R/W) d
-Which tile to discard ?d9
+Which tile to discard ?d1
 ====================================================
             *** TRADITIONAL MAHJONG ***             
 ====================================================
-            Computer:[]    [d1,d4,d8,d4]            
-                     []   [d9]                      
+            Computer:[]    [d2,d8,d7,d4]            
+                     []   [d1]                      
 
                  Unopen Tiles: 26
                   
-                     []   [d9]                      
-             Human:[]    [d8,d4,d6,d8]              
+                     []   [d1]                      
+             Human:[]    [d7,d8,d5,d6]              
 ====================================================
             *** TRADITIONAL MAHJONG ***             
 ====================================================
-            Computer:[]    [d4,d8,d4,d5]            
-                    [d9]   [d1]                     
+            Computer:[]    [d2,d8,d7,d4]            
+                    [d1]   [d1]                     
 
                  Unopen Tiles: 25
                   
-                     []   [d9]                      
-             Human:[]    [d8,d4,d6,d8]              
+                     []   [d1]                      
+             Human:[]    [d7,d8,d5,d6]              
 User Options - Claim/Draw (C/D): d
 ====================================================
             *** TRADITIONAL MAHJONG ***             
 ====================================================
-            Computer:[]    [d4,d8,d4,d5]            
-                    [d9]   [d1]                     
+            Computer:[]    [d2,d8,d7,d4]            
+                    [d1]   [d1]                     
 
                  Unopen Tiles: 24
                   
-                     []   [d9]                      
-            Human:[]    [d8,d4,d6,d8,d7]            
+                     []   [d1]                      
+            Human:[]    [d7,d8,d5,d6,d1]            
+Options: Discard/Rearrange/Win (D/R/W) r
+Input your re-arrange tile d1,d5,d6,d7,d8
+====================================================
+            *** TRADITIONAL MAHJONG ***             
+====================================================
+            Computer:[]    [d2,d8,d7,d4]            
+                    [d1]   [d1]                     
+
+                 Unopen Tiles: 24
+                  
+                     []   [d1]                      
+            Human:[]    [d1,d5,d6,d7,d8]            
 Options: Discard/Rearrange/Win (D/R/W) d
-Which tile to discard ?d4
+Which tile to discard ?d1
 ====================================================
             *** TRADITIONAL MAHJONG ***             
 ====================================================
-            Computer:[]    [d4,d8,d4,d5]            
-                    [d9]   [d1]                     
+            Computer:[]    [d2,d8,d7,d4]            
+                    [d1]   [d1]                     
 
                  Unopen Tiles: 24
                   
-                    [d9]   [d4]                     
-             Human:[]    [d8,d6,d8,d7]              
-
-            *** Computer Claims d4 ***
-             
+                    [d1]   [d1]                     
+             Human:[]    [d5,d6,d7,d8]              
 ====================================================
             *** TRADITIONAL MAHJONG ***             
 ====================================================
-            Computer:[d4,d4,d4]    [d5]             
-                   [d9,d1]   [d8]                   
+            Computer:[]    [d8,d7,d4,d2]            
+                   [d1,d1]   [d2]                   
 
-                 Unopen Tiles: 24
+                 Unopen Tiles: 23
                   
-                     []   [d9]                      
-             Human:[]    [d8,d6,d8,d7]              
+                    [d1]   [d1]                     
+             Human:[]    [d5,d6,d7,d8]              
 User Options - Claim/Draw (C/D): d
 ====================================================
             *** TRADITIONAL MAHJONG ***             
 ====================================================
-            Computer:[d4,d4,d4]    [d5]             
-                   [d9,d1]   [d8]                   
-
-                 Unopen Tiles: 23
-                  
-                     []   [d9]                      
-            Human:[]    [d8,d6,d8,d7,d3]            
-Options: Discard/Rearrange/Win (D/R/W) d
-Which tile to discard ?d3
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-            Computer:[d4,d4,d4]    [d5]             
-                   [d9,d1]   [d8]                   
-
-                 Unopen Tiles: 23
-                  
-                    [d9]   [d3]                     
-             Human:[]    [d8,d6,d8,d7]              
-====================================================
-            *** TRADITIONAL MAHJONG ***             
-====================================================
-           Computer:[d4,d4,d4]    [d5,d5]           
-                   [d9,d1]   [d8]                   
+            Computer:[]    [d8,d7,d4,d2]            
+                   [d1,d1]   [d2]                   
 
                  Unopen Tiles: 22
                   
-                    [d9]   [d3]                     
-             Human:[]    [d8,d6,d8,d7]              
-Computer WIN!!!                                     
+                    [d1]   [d1]                     
+            Human:[]    [d5,d6,d7,d8,d5]            
+Options: Discard/Rearrange/Win (D/R/W) w
+====================================================
+            *** TRADITIONAL MAHJONG ***             
+====================================================
+            Computer:[]    [d8,d7,d4,d2]            
+                   [d1,d1]   [d2]                   
+
+                 Unopen Tiles: 22
+                  
+                    [d1]   [d1]                     
+            Human:[]    [d5,d6,d7,d8,d5]            
+User win !!!
+====================================================
+            *** TRADITIONAL MAHJONG ***             
+====================================================
+            Computer:[]    [d8,d7,d4,d2]            
+                   [d1,d1]   [d2]                   
+
+                 Unopen Tiles: 22
+                  
+                    [d1]   [d1]                     
+            Human:[]    [d5,d6,d7,d8,d5]            
+Human WIN!!!                                        
 Play Again (Y/N)? n
