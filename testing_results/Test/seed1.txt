@@ -1,4 +1,26 @@
 python ../bin/mini_mahjong.py -debug -randomseed 1
+python mini_mahjong.py [-h] [-debug] [-randomseed <INTEGER>]
+   -h         : help
+   -debug     : debug mode
+   -randomseed: Set the random seed, must give an integer
+
+***************************************
+Welcome To The Traditional MAHJONG Game
+***************************************
+=== HOW TO PLAY ===
+=======================================
+- There are 36 "Dots" tiles: d1 through d9, four copies each.
+- Each player starts with four tiles.
+- Take turns, drawing one tile if not win, then discard one.
+- A winning hand contains exactly five tiles in one approved pattern.
+- The approved patterns are pair + chow, or pung + pair.
+    pair: 2 identical tiles (e.g.: d1,d1).
+    chow: 3 consecutive tiles (e.g.: d3,d4,d5)
+    pung (e.g.: d2,d2,d2).
+    Winning Examples are:
+       d4,d5,d6,d4,d4 => chow + pair
+       d6,d6,d2,d2,d2 => pair + pung
+====================================================
 Computer play first? (y/n): n
 ====================================================
             *** TRADITIONAL MAHJONG ***             
