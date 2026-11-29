@@ -1,0 +1,36 @@
+test_all_permutations_of_chow_pair (__main__.MahjongTests.test_all_permutations_of_chow_pair) ... ok
+test_all_permutations_of_pung_pair (__main__.MahjongTests.test_all_permutations_of_pung_pair) ... ok
+test_check_claim_accepts_chow (__main__.MahjongTests.test_check_claim_accepts_chow) ... ok
+test_check_claim_accepts_pung (__main__.MahjongTests.test_check_claim_accepts_pung) ... ok
+test_check_claim_rejects_invalid_set (__main__.MahjongTests.test_check_claim_rejects_invalid_set) ... ok
+test_chow (__main__.MahjongTests.test_chow) ... ok
+test_comp_try_claim_for_chow (__main__.MahjongTests.test_comp_try_claim_for_chow) ... ok
+test_comp_try_claim_for_pung (__main__.MahjongTests.test_comp_try_claim_for_pung) ... ok
+test_comp_try_claim_returns_empty_when_no_claim (__main__.MahjongTests.test_comp_try_claim_returns_empty_when_no_claim) ... ok
+test_computer_starts_with_four (__main__.MahjongTests.test_computer_starts_with_four) ... ok
+test_deal_accounts_for_all_36_tiles (__main__.MahjongTests.test_deal_accounts_for_all_36_tiles) ... ok
+test_dist_tile_draws_all_remaining_tiles (__main__.MahjongTests.test_dist_tile_draws_all_remaining_tiles) ... ok
+test_dist_tile_draws_requested_number (__main__.MahjongTests.test_dist_tile_draws_requested_number) ... ok
+test_dist_tile_removes_exhausted_key (__main__.MahjongTests.test_dist_tile_removes_exhausted_key) ... ok
+test_draw_tile_adds_tile_to_current_player (__main__.MahjongTests.test_draw_tile_adds_tile_to_current_player) ... ok
+test_four_approved_patterns (__main__.MahjongTests.test_four_approved_patterns) ... ok
+test_get_probability_for_available_tile (__main__.MahjongTests.test_get_probability_for_available_tile) ... ok
+test_get_probability_for_unavailable_tile (__main__.MahjongTests.test_get_probability_for_unavailable_tile) ... ok
+test_human_discard_moves_tile_to_discard_pile (__main__.MahjongTests.test_human_discard_moves_tile_to_discard_pile) ... ok
+test_human_starts_with_four (__main__.MahjongTests.test_human_starts_with_four) ... ok
+test_invalid_hand (__main__.MahjongTests.test_invalid_hand) ... ok
+test_invalid_menu_choice_prompts_again (__main__.MahjongTests.test_invalid_menu_choice_prompts_again) ... ok
+test_keys_with_min_values_returns_all_ties (__main__.MahjongTests.test_keys_with_min_values_returns_all_ties) ... ok
+test_order_list (__main__.MahjongTests.test_order_list) ... ok
+test_pair (__main__.MahjongTests.test_pair) ... ok
+test_publicly_discarded_four_d1_tiles_are_unavailable (__main__.MahjongTests.test_publicly_discarded_four_d1_tiles_are_unavailable) ... ok
+test_pung (__main__.MahjongTests.test_pung) ... ok
+test_test_case_checklist_is_printed (__main__.MahjongTests.test_test_case_checklist_is_printed) ... ok
+test_usr_discard_tile_invalid (__main__.MahjongTests.test_usr_discard_tile_invalid) ... ok
+test_usr_discard_tile_valid (__main__.MahjongTests.test_usr_discard_tile_valid) ... ok
+test_usr_lst (__main__.MahjongTests.test_usr_lst) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.004s
+
+OK
