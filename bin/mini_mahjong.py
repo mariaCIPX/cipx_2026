@@ -51,6 +51,7 @@ def init_dots(mj):
 
     The player who goes first receives one extra tile (five total).
     """
+    #mj = {}
     # Create comprehensive to create a dictionary
     mj["DOTS"] = {f"d{i}": 4 for i in range(1, 10)}
     mj["play_tile"] = [[], []]  # player 1 and player 2 hands
@@ -183,7 +184,7 @@ def human_win_or_discard(mj):
 
 
 # Computer Player Claim Tiles
-def comp_try_claim(mj, discard_tile):   
+def comp_try_claim(mj, discard_tile):
     # return a list of 1 tile for PAIR or 2 tiles for CHOW/PUNG form mj['play_tile'][COMP_PLAYER]
     tmp_play_tile = list(mj["play_tile"][COMP_PLAYER]) # Make a copy of play_tile of Computer
     play_count = Counter(tmp_play_tile)
@@ -220,6 +221,15 @@ def comp_try_claim(mj, discard_tile):
 # Computer Player Claim or Draw
 def comp_claim_or_draw(mj):
     if mj['discard_tile'][HUMAN_PLAYER]:
+        # Claim and win
+        if check_win(mj, mj["open_tile"][COMP_PLAYER] + mj["play_tile"][COMP_PLAYER] + \
+                         [mj["discard_tile"][HUMAN_PLAYER][-1]]):
+            mj["open_tile"][COMP_PLAYER] += mj["play_tile"][COMP_PLAYER] + \
+                         [mj["discard_tile"][HUMAN_PLAYER][-1]]
+            mj["play_tile"][COMP_PLAYER] = []
+            mj["discard_tile"][HUMAN_PLAYER] = mj["discard_tile"][HUMAN_PLAYER][:-1]
+            return
+
         claim_tile_set = comp_try_claim(mj, mj['discard_tile'][HUMAN_PLAYER][-1])
         if claim_tile_set:
             print('\n' + f'{"*** Computer Claims " +  str(mj["discard_tile"][HUMAN_PLAYER][-1]) + ' ***\n':^{52}}')
@@ -350,8 +360,9 @@ def comp_win_or_discard(mj):
 # ROUND AND MAIN GAME
 # ------------------------------------------------------------
 
+# Play Game
 def play_game(mj):
-    # prt_how_to_play()   ###
+    prt_how_to_play()   ###
     mj = init_dots(mj)
     # Determine who plays first
     who_plays_first = get_input("Computer play first? (y/n):", ['y', 'n'])   
@@ -493,7 +504,7 @@ def prt_test_cases():
         "28. test_comp_try_claim_for_chow",
         "29. test_comp_try_claim_returns_empty_when_no_claim",
         "30. test_test_case_checklist_is_printed",
-        "31. test_invalid_menu_choice_prompts_again"
+        "31. test_invalid_menu_choice_prompts_again",
     ]
     for number, description in enumerate(test_cases, start=1):
         print(f"{number}. {description}")
