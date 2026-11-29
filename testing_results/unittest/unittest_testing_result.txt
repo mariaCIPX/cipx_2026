@@ -1,3 +1,5 @@
+python ../bin/testcases.py
+
 test_all_permutations_of_chow_pair (__main__.MahjongTests.test_all_permutations_of_chow_pair) ... ok
 test_all_permutations_of_pung_pair (__main__.MahjongTests.test_all_permutations_of_pung_pair) ... ok
 test_check_claim_accepts_chow (__main__.MahjongTests.test_check_claim_accepts_chow) ... ok
@@ -31,6 +33,6 @@ test_usr_discard_tile_valid (__main__.MahjongTests.test_usr_discard_tile_valid) 
 test_usr_lst (__main__.MahjongTests.test_usr_lst) ... ok
 
 ----------------------------------------------------------------------
-Ran 31 tests in 0.004s
+Ran 31 tests in 0.008s
 
 OK
