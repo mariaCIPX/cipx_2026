@@ -316,34 +316,9 @@ The following results are the latest results reported for this project.
 | 4 | Verify that all approved winning combinations are detected correctly | Passed |
 | 5 | Confirm that the winning display shows both players' final tiles | Passed |
 | 6 | Check that the original game presentation remains unchanged | Passed |
-| 7 | Verify that the README and GitHub repository are ready for submission | Passed / checked in |
+| 7 | Verify that the README and GitHub repository are ready for submission | Passed and checked in |
 
 The results above reflect the testing checklist supplied for this project. Run the tests again against the exact files being submitted if the source code or test suite changes.
-
-## 14. Project Files
-
-The project submission should include:
-
-```text
-project-folder/
-|
-|-- mini_mahjong.py
-|-- testcases.py
-|-- README.md
-```
-
-Add any additional course-submission materials required by the project, such as a demonstration video, if applicable.
-
-## 15. Final Submission Checklist
-
-- [x] Game source code checked in to GitHub.
-- [x] 31 unit tests reported as passed.
-- [x] Integration tests #1, #2, #3, #8, and #9 reported as passed.
-- [x] Human and Computer gameplay checked.
-- [x] Draw, discard, pair, Chow, and Pung decisions checked.
-- [x] Winning combinations checked.
-- [x] Winning display and original presentation checked.
-- [x] README updated to describe the current implementation and command-line options.
 
 ---
 
