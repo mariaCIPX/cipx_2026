@@ -1,15 +1,15 @@
-# Traditional Mahjong Game
+# Mini Mahjong Game
 
 ## 1. Project Overview
 
-Traditional Mahjong Game is a two-player, Python-based mini Mahjong game that uses only Dot tiles. One player is controlled by the user (Human), and the other player is controlled by the computer (Computer).
+Mini Mahjong Game is a two-player, Python-based mini Mahjong game that uses only Dot tiles. One player is controlled by the user (Human), and the other player is controlled by the computer (Computer).
 
 - **Human player:** chooses whether to draw or claim an available discard, and chooses whether to discard, rearrange, or declare a win.
 - **Computer player:** automatically draws, checks for winning hands and eligible claims, evaluates tile availability, and selects tiles to discard.
 
 This project demonstrates Python programming concepts including variables, lists, dictionaries, functions, loops, conditional statements, input/output, randomization, and unit testing.
 
-> This is a simplified, five-tile Mahjong-style game for the course project. It is not a complete implementation of all traditional Mahjong rules.
+> This is a simplified, five-tile Mahjong-style game for the course project. It is not a complete implementation of all mini Mahjong rules.
 
 ## 2. Game Components
 
@@ -322,6 +322,6 @@ The results above reflect the testing checklist supplied for this project. Run t
 
 ---
 
-**Project:** Traditional Mahjong Game  
+**Project:** Mini Mahjong Game  
 **Main program:** `mini_mahjong.py`  
 **Test module:** `testcases.py`
